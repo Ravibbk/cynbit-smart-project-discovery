@@ -2,8 +2,10 @@
 
 An independent full-stack prototype demonstrating how **Cynbit Technologies** (`https://cynbit.in`) can turn unstructured contact inquiries into guided project discovery briefs mapped to Cynbit's real service suites.
 
----
 
+---
+Technical-report : https://github.com/Ravibbk/cynbit-smart-project-discovery/blob/main/docs/technical-report.pdf
+---
 ## Problem Statement
 
 An empirical audit of `https://cynbit.in` ([docs/audit.md](./docs/audit.md)) found that primary CTAs (`"Start discovery"`) direct visitors to `/contact` (`"The Blueprint."`), which promises a *"tailored strategic overview"* before connecting—yet presents only 5 flat fields (`Full Name`, `Email Address`, optional `Company`, optional `Industry`, `Your Message`) with:
