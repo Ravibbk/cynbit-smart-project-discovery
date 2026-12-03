@@ -1,4 +1,4 @@
-# Cynbit Smart Project Discovery      live demo : https://cynbit-smart-project-discovery.onrender.com
+# Cynbit Smart Project Discovery   ----   live demo : https://cynbit-smart-project-discovery.onrender.com
 
 An independent full-stack prototype demonstrating how **Cynbit Technologies** (`https://cynbit.in`) can turn unstructured contact inquiries into guided project discovery briefs mapped to Cynbit's real service suites.
 
