@@ -6,6 +6,7 @@ An independent full-stack prototype demonstrating how **Cynbit Technologies** (`
 
 ---
 Live Link: https://cynbit-smart-project-discovery.onrender.com
+---
 Technical-report : https://github.com/Ravibbk/cynbit-smart-project-discovery/blob/main/docs/technical-report.pdf
 ---
 ## Problem Statement
