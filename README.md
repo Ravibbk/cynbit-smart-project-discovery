@@ -6,7 +6,7 @@ An independent full-stack prototype demonstrating how **Cynbit Technologies** (`
 
 - **GitHub Repository:** `https://github.com/Ravibbk/cynbit-smart-project-discovery`
 - **Live Deployed URL:** *Pending Phase 7 Render deployment (will be verified and linked once deployed).*
-
+live demo : https://cynbit-smart-project-discovery.onrender.com
 ---
 
 ## Problem Statement
