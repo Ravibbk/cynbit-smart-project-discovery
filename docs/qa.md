@@ -61,4 +61,15 @@ Measured on the built production bundle (`client/dist` served by Express):
 | **Speed Index** | `0.7 s` | `2.8 s` |
 | **Total Page Weight** | `356 KiB` | `356 KiB` |
 
-*(Live Render URL + live MongoDB Atlas + live Gemini API key verification will be appended after Phase 7 deployment.)*
+---
+
+## 4. Live Render Deployment Verification (`https://cynbit-smart-project-discovery.onrender.com`)
+
+Verified from a clean headless Chromium session on December 3, 2026:
+- **Cold-start warm-up (`GET /api/health`):** Returned `200 OK` in `23.4 s` (`{"status":"ok","dbConnected":true,"uptimeSeconds":6}`).
+- **End-to-End Live Discovery Submission (`POST /api/discovery`):** Returned `201 Created` (`id: 6b1191b2784fe289149782ff`, `recommendedService: "CRM & Workflow Automation"`, `aiGenerated: true`, `4` suggested approach steps) using live Gemini API + MongoDB Atlas persistence.
+- **Mobile (`375×812`) & Console Errors:** Zero horizontal overflow, working mobile drawer `Close` button, `/admin` sign-in rendered cleanly, `0` console/page errors on desktop and mobile.
+- **Live Lighthouse (`https://cynbit-smart-project-discovery.onrender.com/`):**
+  - **Desktop:** Performance **92**, Accessibility **100**, Best Practices **100**, SEO **100** (`FCP 1.2 s`, `LCP 1.2 s`, `CLS 0.02`, `TBT 0 ms`, `Speed Index 1.6 s`, `149 KiB` total transfer).
+  - **Mobile:** Performance **96**, Accessibility **100**, Best Practices **100**, SEO **100** (`FCP 2.2 s`, `LCP 2.2 s`, `CLS 0`, `TBT 10 ms`, `Speed Index 2.6 s`, `149 KiB` total transfer).
+- **Note on `/admin` Live Authentication:** The `/admin` login UI was verified live; authenticated `/admin` listing/update/export was verified in Supertest + local Playwright/Edge against `MongoMemoryServer` (Render `ADMIN_PASSWORD` is kept private by the repo owner).

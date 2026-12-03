@@ -1,6 +1,7 @@
 # Technical Report: Cynbit Smart Project Discovery
 
 **Candidate:** Ravindra Kumar (`https://github.com/Ravibbk/cynbit-smart-project-discovery`)  
+**Live Deployment:** `https://cynbit-smart-project-discovery.onrender.com`  
 **Role:** Full Stack Developer Intern — Phase 2 Technical Assessment  
 **Date:** December 3, 2026  
 
@@ -121,23 +122,24 @@ All checks below were executed against the codebase (`docs/qa.md`):
 - **Live Gemini SDK Fallback Check:** Invoked `GeminiBriefProvider` against `generativelanguage.googleapis.com` with `'deliberately-invalid-key'`; verified `API_KEY_INVALID` was caught cleanly and returned `aiGenerated: false` with a 4-point `AI Automation Suite` brief.
 - **Playwright E2E (`2/2` passed):** Full flow + Back persistence + step focus + mobile drawer + `/admin` verification at `1440×900` and `375×812` with zero console errors.
 - **Microsoft Edge Cross-Browser QA (`9/9` checks passed):** Verified `320px`/`768px` overflow, empty/invalid errors, simulated `503` retry banner, 700ms throttled loading indicator, `"Start over"`, and `/admin` persistence.
+- **Live Render & MongoDB Atlas Verification (`https://cynbit-smart-project-discovery.onrender.com`):** Clean browser session confirmed `GET /api/health` (`200 OK`, `dbConnected: true` after `23.4 s` free-tier cold start), full 4-step live submission returning `201 Created` (`id: 6b1191b2784fe289149782ff`, `recommendedService: "CRM & Workflow Automation"`, `aiGenerated: true`), `375px` mobile zero overflow with working drawer `Close`, and `0` console errors.
 
 ---
 
 ## 11. Results (Measured Before vs. Prototype)
 
-> **Scope Caveat:** `https://cynbit.in/` is a multi-section marketing homepage with third-party analytics (`GTM`), whereas the prototype (`http://127.0.0.1:4173/`) is a focused single-page application running locally. Scores are not directly equivalent site-to-site, but demonstrate the measurable impact of removing the `1.12 MB` icon font, fixing accessibility semantics, and lazy-loading routes.
+> **Scope Caveat:** `https://cynbit.in/` is a multi-section marketing homepage with third-party analytics (`GTM`), whereas `https://cynbit-smart-project-discovery.onrender.com/` is a focused single-page application. Scores are not directly equivalent site-to-site, but demonstrate the measurable impact of removing the `1.12 MB` icon font, fixing accessibility semantics, and lazy-loading routes.
 
-| Metric | `https://cynbit.in/` (Desktop / Mobile) | Prototype Build (Desktop / Mobile) |
+| Metric | `https://cynbit.in/` (Desktop / Mobile) | Live Render Prototype (Desktop / Mobile) |
 |---|---|---|
-| **Performance** | `59` / `43` | **`99` / `91`** |
+| **Performance** | `59` / `43` | **`92` / `96`** |
 | **Accessibility** | `86` / `82` | **`100` / `100`** |
 | **Best Practices** | `100` / `96` | **`100` / `100`** |
 | **SEO** | `92` / `100` | **`100` / `100`** |
-| **LCP** | `4.8 s` / `8.1 s` | **`0.7 s` / `2.8 s`** |
+| **LCP** | `4.8 s` / `8.1 s` | **`1.2 s` / `2.2 s`** |
 | **TBT** | `0 ms` / `670 ms` | **`0 ms` / `10 ms`** |
 | **CLS** | `0.007` / `0.013` | `0.02` / `0` |
-| **Total Page Weight** | `1,718 KiB` / `1,707 KiB` | **`356 KiB` / `356 KiB`** |
+| **Total Page Weight** | `1,718 KiB` / `1,707 KiB` | **`149 KiB` / `149 KiB`** |
 
 ---
 

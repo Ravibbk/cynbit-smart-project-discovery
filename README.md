@@ -1,11 +1,11 @@
-# Cynbit Smart Project Discovery   ----   live demo : https://cynbit-smart-project-discovery.onrender.com
+# Cynbit Smart Project Discovery
 
 An independent full-stack prototype demonstrating how **Cynbit Technologies** (`https://cynbit.in`) can turn unstructured contact inquiries into guided project discovery briefs mapped to Cynbit's real service suites.
 
 > **Scope Note:** This is an independent prototype built by **Ravindra Kumar** for the Cynbit Technologies Phase 2 Full Stack Developer Intern assessment. It does **not** modify Cynbit's production site and assumes no access to Cynbit's repository, analytics, or CRM.
 
 - **GitHub Repository:** `https://github.com/Ravibbk/cynbit-smart-project-discovery`
-- **Live Deployed URL:** *Pending Phase 7 Render deployment (will be verified and linked once deployed).*
+- **Live Deployed URL:** `https://cynbit-smart-project-discovery.onrender.com` *(verified live on Dec 3, 2026)*
 
 ---
 
