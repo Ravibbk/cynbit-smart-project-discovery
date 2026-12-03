@@ -3,7 +3,9 @@
 An independent full-stack prototype demonstrating how **Cynbit Technologies** (`https://cynbit.in`) can turn unstructured contact inquiries into guided project discovery briefs mapped to Cynbit's real service suites.
 
 
+
 ---
+Live Link: https://cynbit-smart-project-discovery.onrender.com
 Technical-report : https://github.com/Ravibbk/cynbit-smart-project-discovery/blob/main/docs/technical-report.pdf
 ---
 ## Problem Statement
