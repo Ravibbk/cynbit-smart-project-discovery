@@ -1,0 +1,27 @@
+{
+  "name": "cynbit-smart-project-discovery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Guided Smart Project Discovery prototype for Cynbit Technologies",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c cyan,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=client run build",
+    "start": "npm --workspace=server run start",
+    "lint": "eslint client/src server/src server/tests",
+    "test": "npm --workspace=server run test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@playwright/test": "^1.57.0",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.0.0"
+  }
+}
